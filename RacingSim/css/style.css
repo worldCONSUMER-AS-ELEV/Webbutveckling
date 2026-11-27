@@ -1,15 +1,15 @@
 
 #Sigma {
     display: grid;
-    height: 175vh;
+    height: 200vh;
 
     grid-template-columns: 1fr 1fr 1fr;
+    grid-template-rows: 20vh 100vh 50vh 50vh 50vh;
     grid-template-areas:
         "header header header"
         "main main main"
         "nav1 nav1 nav1"
         "nav2 nav2 nav2"
-        "nav3 nav3 nav3"
         "footer footer footer";
 }
 
@@ -25,22 +25,26 @@ body {
 
 header {
     grid-area: header;
-    background: rgba(210, 180, 140, 1);
-    padding: 40px;
-}
+    background: #363030;
+    color:white;
+    padding: 10px;
+    display: grid;
+    box-sizing: border-box;
+    grid-template-columns: 10vw 1fr 10vw 10vw;
+}   
 
 main {
     grid-area: main;
-    background: rgba(0, 191, 255, 1);
+    background: white;
     padding: 250px;
 }
 
-.nav1, .nav2, .nav3 {
+.nav1, .nav2{
     display: grid;
     justify-items: center;
     align-items: center;
     padding: 50px;
-    background-color: rgba(255, 0, 0, 1);
+    color: #363030;
 }
 
 .nav-container {
@@ -49,16 +53,16 @@ main {
     gap: 25px;
 
     width: 95%;
-    padding: 40px;
-    background: rgb(158, 34, 34);
-    border: 1px solid rgba(0, 0, 0, 1);
+    padding: 50px;
+    background: #754F4B;
+    border: 1px solid #E13723;
     border-radius: 20px;
 }
 
 .nav-container div {
-    background: rgb(224, 128, 128);
-    border: 1px rgb(125, 74, 74);
-    padding: 40px;
+    background: #E13723;
+    color:white;
+    padding: 90px;
     border-radius: 10px;
     text-align: center;
 
@@ -66,26 +70,31 @@ main {
 
 .nav1 {
     grid-area: nav1;
-    background: rgba(255, 0, 0, 1);
+    background: #363030;
     padding: 40px;
 }
 
 .nav2 {
     grid-area: nav2;
-    background: rgba(255, 0, 0, 1);
+    background: #363030;
     padding: 40px;
 }
 
-.nav3 {
-    grid-area: nav3;
-    background: rgba(255, 0, 0, 1);
-    padding: 40px;
-} 
+img{
+    max-height:450px;
+    max-width:450px;
+    border-radius:100px;
+    z-index:1;
+    transform: translateY(-190px);
+    position:relative;
+}
+
 
 footer {
     grid-area: footer;
-    background: rgba(210, 180, 140, 1);
-    padding: 50px;
+    background: #363030;
+    color: white;
+    padding: 60px;
 }
 
 #Sigma > * {
