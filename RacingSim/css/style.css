@@ -32,6 +32,14 @@ img {
     z-index: 1;
 }
 
+main {
+    grid-area: main;
+
+    background-image:
+        linear-gradient(rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.3)),
+        url("../IMG/CARMain.jpg");
+}
+
 header {
     grid-area: header;
     background: #363030;
