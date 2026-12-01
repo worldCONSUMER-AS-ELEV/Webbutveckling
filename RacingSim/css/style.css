@@ -33,11 +33,20 @@ img {
 }
 
 main {
-    grid-area: main;
+     overflow: hidden;
+     margin-inline-start: main;
 
-    background-image:
+     background-image:
         linear-gradient(rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.3)),
         url("../IMG/CARMain.jpg");
+}
+
+ .main-content {
+ }
+
+.main-content img {
+      width: 1080px;
+      height: auto;
 }
 
 header {
