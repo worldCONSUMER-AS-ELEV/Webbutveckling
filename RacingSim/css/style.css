@@ -42,11 +42,13 @@ main {
 }
 
  .main-content {
+    transform: translateY(-300px);
  }
 
 .main-content img {
-      width: 1080px;
+      width: 1580px;
       height: auto;
+      transform: translatex(-300px);
 }
 
 header {
