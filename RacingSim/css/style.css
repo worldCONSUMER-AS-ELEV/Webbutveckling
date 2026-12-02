@@ -13,6 +13,19 @@
         "footer footer footer";
 }
 
+#event {
+    display: grid;
+    height: 100vh;
+
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-rows: 20vh 50vh 50vh;
+    grid-template-areas:
+       "header header header"
+       "nav3 nav3 nav3"
+       "footer footer footer";
+}
+
+
 body {
     margin: 0;
     padding: 0;
@@ -125,6 +138,13 @@ main {
     padding: 40px;
 }
 
+.nav3 {
+    grid-area: nav3;
+    background: #363030;
+    padding: 40px;
+
+}
+
 footer {
     grid-area: footer;
     background: #363030;
@@ -179,4 +199,18 @@ footer {
 
 #Sigma > * {
     border: 1px solid black;
+}
+
+.nav3 {
+    display: flex;
+    grid-area: nav3;
+    gap: 25px;
+    height: 30%;
+    width: 80%;
+    margin: auto;
+
+    padding: 50px;
+    background: #754F4B;
+    border: 1px solid #E13723;
+    border-radius: 20px;
 }
