@@ -15,10 +15,10 @@
 
 #event {
     display: grid;
-    height: 100vh;
+    height: 150vh;
 
     grid-template-columns: 1fr 1fr 1fr;
-    grid-template-rows: 20vh 50vh 50vh;
+    grid-template-rows: 20vh 80vh 50vh;
     grid-template-areas:
        "header header header"
        "nav3 nav3 nav3"
@@ -198,14 +198,14 @@ footer {
 }
 
 #Sigma > * {
-    border: 1px solid black;
+    border: 0px solid black;
 }
 
 .nav3 {
     display: flex;
     grid-area: nav3;
     gap: 25px;
-    height: 30%;
+    height: 50%;
     width: 80%;
     margin: auto;
 
