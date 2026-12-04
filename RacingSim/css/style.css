@@ -18,7 +18,7 @@
     height: 150vh;
 
     grid-template-columns: 1fr 1fr 1fr;
-    grid-template-rows: 20vh 80vh 50vh;
+    grid-template-rows: 20vh 50vh 50vh;
     grid-template-areas:
        "header header header"
        "nav3 nav3 nav3"
@@ -190,7 +190,7 @@ footer {
 }
 
 .footer-bottom {
-    border-top: 1px solid #754F4B;
+    border-top: 1px solid #E13723;
     margin-top: 40px;
     padding-top: 15px;
     text-align: center;
@@ -203,14 +203,55 @@ footer {
 
 .nav3 {
     display: flex;
-    grid-area: nav3;
-    gap: 25px;
-    height: 50%;
-    width: 80%;
-    margin: auto;
-
-    padding: 50px;
+    justify-content: center;
+    width: 85%;
+    margin: 60px auto;
+    padding: 30px;
     background: #754F4B;
     border: 1px solid #E13723;
     border-radius: 20px;
+}
+
+.nav-container3 {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    width: 100%;
+}
+
+.nav-container3 div {
+    background: #E13723;
+    color: white;
+    padding: 35px 25px;
+    border-radius: 15px;
+    text-align: center;
+    border: 1px solid #9A625B;
+}
+
+.nav-container3 h2 {
+    font-size: 32px;
+    margin: 0 0 15px;
+    color: #FFFFFF;
+    letter-spacing: 2px;
+}
+
+.nav-container3 h3 {
+    font-size: 18px;
+    color: #f1d0cc;
+    text-transform: uppercase;
+    margin: 0 0 15px;
+}
+
+.nav-container3 a {
+    display: inline-block;
+    color: white;
+    text-decoration: none;
+    background: #E13723;
+    padding: 10px 22px;
+    border-radius: 6px;
+    font-weight: bold;
+}
+
+.nav-container3 a:hover {
+    background: #B82B1C;
 }
