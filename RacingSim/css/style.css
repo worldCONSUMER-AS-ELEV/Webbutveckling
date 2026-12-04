@@ -15,7 +15,7 @@
 
 #event {
     display: grid;
-    height: 150vh;
+    height: 130vh;
 
     grid-template-columns: 1fr 1fr 1fr;
     grid-template-rows: 20vh 50vh 50vh;
@@ -25,6 +25,17 @@
        "footer footer footer";
 }
 
+#racing {
+    display: grid;
+    height: auto;
+
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-rows: 20vh auto 50vh;
+    grid-template-areas:
+       "header header header"
+       "pris pris pris"
+       "footer footer footer";
+}
 
 body {
     margin: 0;
@@ -205,7 +216,7 @@ footer {
     display: flex;
     justify-content: center;
     width: 85%;
-    margin: 60px auto;
+    margin: auto;
     padding: 30px;
     background: #754F4B;
     border: 1px solid #E13723;
@@ -254,4 +265,59 @@ footer {
 
 .nav-container3 a:hover {
     background: #B82B1C;
+}
+
+.pris-content {
+    grid-area: pris;
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    margin: 60px auto;
+
+    width: 88%;
+    padding: 20px;
+    background: #754F4B;
+    border: 1px solid #E13723;
+    border-radius: 20px;
+}
+.pris-content div {
+    justify-content: space-between;
+    align-items: center;
+    display: flex;
+
+    color: white;
+    font-weight: bold;
+    grid-row: auto;
+    background: #E13723;
+    padding: 35px 25px;
+    border-radius: 15px;
+    border: 1px solid #9A625B;
+}
+
+.pris-content h2 {
+    font-size: 30px;
+    text-align: left;
+    font-weight: bold;
+}
+
+.pris-content a {
+    font-size: 20px;
+    text-align: right;
+    display: inline-block;
+    color: white;
+    text-decoration: none;
+    background: #E13723;
+    padding: 10px 22px;
+    border-radius: 6px;
+    font-weight: bold;
+}
+
+.pris-content a:hover {
+    background: #B82B1C;
+}
+
+.pris-title {
+    text-align: center;
+    color: white;
+    margin-bottom: 0px;
 }
